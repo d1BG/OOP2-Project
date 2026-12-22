@@ -5,10 +5,14 @@ import javafx.collections.ObservableList;
 import javafx.fxml.FXML;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 
 import java.util.Optional;
 
 public class HelloController {
+
+    private static final Logger LOGGER = LogManager.getLogger();
     // private final ObservableList<TestObj> testData;
     public Button addButton;
 
@@ -27,6 +31,7 @@ public class HelloController {
 
     @FXML
     protected void onHelloButtonClick() {
+        LOGGER.info("button hello clicked!");
         welcomeText.setText("Welcome to JavaFX Application!");
     }
 
