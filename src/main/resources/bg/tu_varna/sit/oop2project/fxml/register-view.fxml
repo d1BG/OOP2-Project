@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="bg.tu_varna.sit.oop2project.RegisterController"
+            alignment="CENTER" spacing="12" fx:id="root">
+    <Label text="Register"/>
+    <VBox alignment="CENTER" spacing="2">
+        <TextField fx:id="firstNameField" promptText="First name" maxWidth="150"/>
+        <TextField fx:id="lastNameField" promptText="Last name" maxWidth="150"/>
+        <TextField fx:id="phoneField" promptText="Phone" maxWidth="150"/>
+        <TextField fx:id="usernameField" promptText="Username" maxWidth="150"/>
+        <PasswordField fx:id="passwordField" promptText="Password" maxWidth="150"/>
+    </VBox>
+    <Button text="Register" onAction="#onRegisterClick" prefWidth="150"/>
+
+    <Hyperlink text="Login" onAction="#onLoginClick"/>
+</VBox>
