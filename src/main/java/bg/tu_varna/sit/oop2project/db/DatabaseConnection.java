@@ -1,4 +1,4 @@
-package bg.tu_varna.sit.oop2project;
+package bg.tu_varna.sit.oop2project.db;
 
 import java.sql.Connection;
 import java.sql.DriverManager;

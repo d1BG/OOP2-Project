@@ -1,5 +1,6 @@
-package bg.tu_varna.sit.oop2project;
+package bg.tu_varna.sit.oop2project.controllers;
 
+import bg.tu_varna.sit.oop2project.CourierApplication;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.control.PasswordField;
@@ -17,7 +18,7 @@ public class RegisterController {
     public PasswordField passwordField;
 
     public void onLoginClick(ActionEvent actionEvent) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("fxml/login-view.fxml"));
+        FXMLLoader fxmlLoader = new FXMLLoader(CourierApplication.class.getResource("fxml/login-view.fxml"));
         root.getScene().setRoot(fxmlLoader.load());
     }
 

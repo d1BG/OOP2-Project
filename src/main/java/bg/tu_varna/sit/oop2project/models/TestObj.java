@@ -1,4 +1,4 @@
-package bg.tu_varna.sit.oop2project;
+package bg.tu_varna.sit.oop2project.models;
 
 public class TestObj {
     private Long id;

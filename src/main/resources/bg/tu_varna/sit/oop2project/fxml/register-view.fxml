@@ -8,7 +8,7 @@
 
 <VBox xmlns="http://javafx.com/javafx"
             xmlns:fx="http://javafx.com/fxml"
-            fx:controller="bg.tu_varna.sit.oop2project.RegisterController"
+            fx:controller="bg.tu_varna.sit.oop2project.controllers.RegisterController"
             alignment="CENTER" spacing="12" fx:id="root">
     <Label text="Register"/>
     <VBox alignment="CENTER" spacing="2">

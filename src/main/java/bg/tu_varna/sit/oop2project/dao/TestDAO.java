@@ -1,4 +1,7 @@
-package bg.tu_varna.sit.oop2project;
+package bg.tu_varna.sit.oop2project.dao;
+
+import bg.tu_varna.sit.oop2project.db.DatabaseConnection;
+import bg.tu_varna.sit.oop2project.models.TestObj;
 
 import java.sql.*;
 import java.util.ArrayList;

@@ -1,10 +1,8 @@
-package bg.tu_varna.sit.oop2project;
+package bg.tu_varna.sit.oop2project.controllers;
 
-import javafx.collections.FXCollections;
-import javafx.collections.ObservableList;
+import bg.tu_varna.sit.oop2project.models.TestObj;
 import javafx.fxml.FXML;
 import javafx.scene.control.*;
-import javafx.scene.control.cell.PropertyValueFactory;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
