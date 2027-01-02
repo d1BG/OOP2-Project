@@ -30,10 +30,15 @@
             <artifactId>h2</artifactId>
             <version>2.5.252</version>
         </dependency>
-        <dependency>
+        <dependency> <!-- Logging -->
             <groupId>org.apache.logging.log4j</groupId>
             <artifactId>log4j-core</artifactId>
             <version>2.26.1</version>
+        </dependency>
+        <dependency> <!-- Password Hashing Algo -->
+            <groupId>at.favre.lib</groupId>
+            <artifactId>bcrypt</artifactId>
+            <version>0.10.2</version>
         </dependency>
         <dependency>
             <groupId>org.junit.jupiter</groupId>
